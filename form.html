@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROAST PC - Онлайн запись</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <header id="start">
+
+        <a href="index.html">
+            <img src="photo_2026-11-19_17-29-05.jpg" alt="ROAST PC">
+        </a>
+
+        <nav>
+            <button><a href="index.html">Главная</a></button>
+            <button><a href="index.html#hero">Инфо</a></button>
+            <button><a href="index.html#footer">Контакты</a></button>
+        </nav>
+
+        <button type="button" id="open-settings" class="settings-button"></button>
+
+    </header>
+
+
+    <section class="hero" id="hero">
+
+        <h1>Онлайн запись</h1>
+        <p class="subtitle">Забронируй своё место в ROAST PC</p>
+
+        <form class="fullboxform" id="bookingForm">
+
+            <div class="form-progress">
+
+                <div class="progress-info">
+                    <span>Заполнение формы</span>
+                    <span id="progress-text">0%</span>
+                </div>
+
+                <div class="progress-line">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+
+            </div>
+
+
+            <div class="firstquast">
+
+                <label for="username">1. Ваше имя</label>
+
+                <input
+                    type="text"
+                    name="name"
+                    id="username"
+                    placeholder="Например, Дмитрий"
+                    minlength="2"
+                    maxlength="60"
+                    autocomplete="name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="secondquast">
+
+                <label>2. В каком городе вы хотите нас посетить?</label>
+
+                <div class="fullboxsecond">
+
+                    <label class="secondquast-vibor">
+                        <input
+                            type="radio"
+                            name="city"
+                            value="Камянское"
+                            required
+                        >
+                        <span>Камянское</span>
+                    </label>
+
+                    <label class="secondquast-vibor">
+                        <input
+                            type="radio"
+                            name="city"
+                            value="Днепр"
+                        >
+                        <span>Днепр</span>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <div class="thirdquast">
+
+                <label for="phone">
+                    3. Ваш номер телефона для связи
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="telefon"
+                    placeholder="+380 xx xxx xxxx"
+                    minlength="10"
+                    maxlength="19"
+                    autocomplete="tel"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+                Отправить
+            </button>
+
+            <p class="success-message" id="success-message">
+                Заявка успешно заполнена!
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <!-- ОКНО НАСТРОЕК -->
+
+    <div class="settings-overlay" id="settings-overlay">
+
+        <div class="settings-panel">
+
+            <button
+                type="button"
+                class="close-settings"
+                id="close-settings"
+            >×</button>
+
+            <h2>SYSTEM SETTINGS</h2>
+
+            <p class="settings-description">
+                Настрой ROAST PC под себя
+            </p>
+
+
+            <div class="setting">
+
+                <div>
+                    <h3>Курсор</h3>
+                    <p>След и эффект нажатия мыши</p>
+                </div>
+
+                <input type="checkbox" id="cursor-toggle" checked>
+
+            </div>
+
+
+            <div class="setting">
+
+                <div>
+                    <h3>Частицы</h3>
+                    <p>Анимированный фон сайта</p>
+                </div>
+
+                <input type="checkbox" id="particles-toggle" checked>
+
+            </div>
+
+
+            <div class="setting">
+
+                <div>
+                    <h3>Анимации</h3>
+                    <p>Плавные переходы и эффекты</p>
+                </div>
+
+                <input type="checkbox" id="animations-toggle" checked>
+
+            </div>
+
+
+            <div class="setting">
+
+                <div>
+                    <h3>Звук клавиш</h3>
+                    <p>Звуки при нажатии клавиатуры</p>
+                </div>
+
+                <input type="checkbox" id="sound-toggle" checked>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="reset-settings"
+                class="reset-settings"
+            >
+                Сбросить настройки
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script2.js"></script>
+
+</body>
+</html>
